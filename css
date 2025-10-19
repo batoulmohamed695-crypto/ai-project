@@ -1,0 +1,43 @@
+/* تنسيق عام للصفحة */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  padding: 20px;
+  direction: rtl;
+}
+
+/* تنسيق العناوين */
+h1, h2 {
+  color: #333;
+  font-size: 22px;
+}
+
+/* تنسيق الجدول */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: #fff;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+  font-size: 16px;
+}
+
+table th {
+  background-color: #e0e0e0;
+  font-weight: bold;
+}
+
+/* تنسيق الروابط */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>التطبيقات - تطبيقات الذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/myFunctions.js"></script>
+</head>
+<body>
+
+  <h1>صفحة التطبيقات</h1>
+
+  <table>
+    <tr>
+      <th>اسم التطبيق</th>
+      <th>اسم الشركة المطورة</th>
+      <th>مجال الاستخدام</th>
+      <th>مجاني / غير مجاني</th>
+      <th>إظهار التفاصيل</th>
+    </tr>
+
+    <!-- التطبيق الأول -->
+    <tr>
+      <td>ChatGPT</td>
+      <td>OpenAI</td>
+      <td>Education</td>
+      <td>مجاني</td>
+      <td><input type="checkbox" onclick="toggleDetails('details1')"></td>
+    </tr>
+    <tr id="details1" style="display: none;">
+      <td colspan="5">
+        <strong>رابط الموقع:</strong> <a href="https://chat.openai.com" target="_blank">https://chat.openai.com</a><br>
+        <strong>شرح مختصر:</strong> مساعد ذكي يعتمد على الذكاء الاصطناعي للإجابة على الأسئلة.<br>
+        <img src="assets/images/chatgpt.png" alt="ChatGPT Logo" width="100"><br>
+        <audio controls>
+          <source src="assets/audio/chatgpt.mp3" type="audio/mpeg">
+        </audio>
+      </td>
+    </tr>
+
+    <!-- التطبيق الثاني -->
+    <tr>
+      <td>Duolingo</td>
+      <td>Duolingo Inc</td>
+      <td>Education</td>
+      <td>مجاني</td>
+      <td><input type="checkbox" onclick="toggleDetails('details2')"></td>
+    </tr>
+    <tr id="details2" style="display: none;">
+      <td colspan="5">
+        <strong>رابط الموقع:</strong> <a href="https://www.duolingo.com" target="_blank">https://www.duolingo.com</a><br>
+        <strong>شرح مختصر:</strong> تطبيق لتعلم اللغات بطريقة تفاعلية.<br>
+        <img src="assets/images/duolingo.png" alt="Duolingo Logo" width="100"><br>
+        <video width="200" controls>
+          <source src="assets/video/duolingo.mp4" type="video/mp4">
+        </video>
+      </td>
+    </tr>
+
+  </table>
+
+</body>
+</html>
